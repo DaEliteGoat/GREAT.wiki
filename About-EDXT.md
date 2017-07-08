@@ -1,0 +1,1 @@
+I invited you so that you can guide the project, not induce seizures like on my other repository. Use your expertise to experiment, not induce seizures.
